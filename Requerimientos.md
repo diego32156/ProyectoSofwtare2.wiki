@@ -7,5 +7,5 @@
 |RQ-05|Deben poder marcar una cita como completada una vez que hayan atendido al cliente    | Desarrollador  | Empleado |
 |RQ-06|El sistema debe asignar automáticamente citas a empleados disponibles según la disponibilidad de servicios y horarios en cada sede |Sistema| Empleado |  
 |RQ-07|Después de asignar una cita, el sistema debe enviar automáticamente un correo electrónico de confirmación al cliente con los detalles de la cita| Sistema  | Cliente  |
-|RQ-08|Si un empleado no atiende una cita dentro de los 3 minutos posteriores a su inicio, él debe cerrar la cita y liberar el turno para otro cliente | Desarrollador   |Empleado    |
+|RQ-08|Si un cliente no llega a su cita dentro de los 3 minutos posteriores a su inicio, él empleado debe cerrar la cita y liberar el turno para otro cliente | Desarrollador   |Empleado    |
 |RQ-09|El sistema debe generar informes que muestren el servicio más utilizado por sede, el tiempo promedio de atención por servicio y sede y debe identificar al empleado que atiende más y menos citas, junto con el servicio prestado.  | Desarrollador  | Gerente banco|
