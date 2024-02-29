@@ -1,7 +1,7 @@
 | Código| Descripción| Rol| Usuario Funcional|
 |-------------|---------|--------|--------|
-|RQ-01|El sistema debe permitir a los clientes registrarse proporcionando información básica, tales como nombre, apellido, correo electrónico y número de teléfono. Desarrollador | Cliente|
-|RQ-02|Los clientes deben poder solicitar citas para servicios específicos (caja, asesoría, obtención de nuevos productos) con al menos 1 hora de anticipación| Desarrollador  |Cliente  |
+|RQ-01|El sistema debe permitir a los clientes registrarse proporcionando información básica, tales como nombre, apellido, correo electrónico y número de teléfono. |Desarrollador | Cliente|
+|RQ-02| Los clientes deben poder solicitar citas para servicios específicos, como transacciones en caja, asesoría financiera, o adquisición de nuevos productos, con al menos 1 hora de anticipación. El sistema deberá proporcionar una interfaz intuitiva que permita a los clientes seleccionar el tipo de servicio deseado, elegir un horario disponible y confirmar la cita con un mínimo de 1 hora de antelación a la hora deseada de la cita. Además, se debe garantizar que los clientes reciban una confirmación inmediata de la cita una vez que se haya programado correctamente. El sistema deberá gestionar eficientemente las citas programadas y notificar tanto a los clientes como al personal correspondiente sobre las citas pendientes con la debida antelación. En caso de cancelación por parte del cliente, el sistema deberá liberar automáticamente la franja horaria reservada con al menos 30 minutos de anticipación a la hora de inicio programada de la cita. | Desarrollador  |Cliente  |
 |RQ-03|Deben poder seleccionar la sede y el horario deseado para la cita     | Desarrollador | Cliente |
 |RQ-04|Los empleados deben poder ver las citas asignadas a ellos | Desarrollador  |Empleado|
 |RQ-05|Deben poder marcar una cita como completada una vez que hayan atendido al cliente    | Desarrollador  | Empleado |
