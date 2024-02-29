@@ -1,6 +1,6 @@
 | Código| Descripción| Rol| Usuario Funcional|
 |-------------|---------|--------|--------|
-|RQ-01|El sistema debe permitir a los clientes registrarse proporcionando información básica como nombre, apellido, correo electrónico y número de teléfono| Desarrollador | Cliente|
+|RQ-01|El sistema debe permitir a los clientes registrarse proporcionando información básica, tales como nombre, apellido, correo electrónico y número de teléfono. Desarrollador | Cliente|
 |RQ-02|Los clientes deben poder solicitar citas para servicios específicos (caja, asesoría, obtención de nuevos productos) con al menos 1 hora de anticipación| Desarrollador  |Cliente  |
 |RQ-03|Deben poder seleccionar la sede y el horario deseado para la cita     | Desarrollador | Cliente |
 |RQ-04|Los empleados deben poder ver las citas asignadas a ellos | Desarrollador  |Empleado|
