@@ -10,6 +10,6 @@
 |RQ-08|Si un cliente no llega a su cita dentro de los 3 minutos posteriores a su inicio, el empleado debe cerrar la cita y liberar el turno para otro cliente. | Desarrollador   |Empleado    |
 |RQ-09|E El sistema debe generar informes que muestren:
 
-1.El servicio más utilizado por sede.
-2.El tiempo promedio de atención por servicio y sede.
-3.Identificar al empleado que atiende más y menos citas, junto con el servicio prestado.  | Desarrollador  | Gerente banco|
+|  |1.El servicio más utilizado por sede.
+|  |2.El tiempo promedio de atención por servicio y sede.
+|  |3.Identificar al empleado que atiende más y menos citas, junto con el servicio prestado.  | Desarrollador  | Gerente banco|
