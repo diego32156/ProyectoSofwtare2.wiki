@@ -1,6 +1,6 @@
 | No| Fecha-Hora | Evidencia |
 |-------------|--------|---------|
 |1|04/04/2024 8:46PM|[Daily1.pdf](https://github.com/diego32156/ProyectoSofwtare2/files/14878854/Daily1.pdf)|
-|2|||
-|3|||
+|2|08/04/2024 3:26PM|[Daily2.pdf](https://github.com/diego32156/ProyectoSofwtare2/files/14925947/Daily2.pdf)|
+|3|09/04/2024 8:26PM||
 |4|||
