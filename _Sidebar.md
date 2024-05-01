@@ -15,3 +15,7 @@ BackLog
 ----
 Sprint 1
 * [Dailys](Daylys)
+----
+Sprint 2
+* [Planning](Plannig)
+* [Dailys](Daylys)
