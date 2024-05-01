@@ -3,7 +3,7 @@
 | 1 | HU01 | Registro de citas | 13 | X  |  |  |
 | 2 | HU02 | Sistema de Gestión de Citas | 3 | X |  |  |
 | 3 | HU03 |Los usuarios deben poder seleccionar la sede y el horario deseado para agendar una cita | 3 | X |  |  |
-| 4 | HU04 | Agenda Bancaria Personalizada: Gestión Integral de Citas | 8 | X |  |
+| 4 | HU04 | Agenda Bancaria Personalizada: Gestión Integral de Citas | 3 | X |  |
 | 5 | HU05 | Los empleados deben tener la capacidad de marcar una cita como completada una vez que hayan atendido al cliente. | 8  |  | X |  |
 | 6 | HU06 | Asignación automática de citas | 8  |  | X |  |
 | 7 | HU07 | Confirmación automática de citas por correo electrónico. | 3 |  | X |  |
